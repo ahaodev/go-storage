@@ -1,0 +1,21 @@
+# IDE
+.idea/
+.vscode/
+
+# Go build/test artifacts
+*.exe
+*.test
+*.out
+/bin/
+/dist/
+
+# Coverage
+coverage.txt
+coverage.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env
+.env
